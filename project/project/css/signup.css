@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background:
+    radial-gradient(circle at 12% 6%, rgba(83, 192, 164, 0.24), rgba(83, 192, 164, 0) 44%),
+    radial-gradient(circle at 92% 12%, rgba(46, 159, 134, 0.14), rgba(46, 159, 134, 0) 38%),
+    linear-gradient(180deg, #edf5f1 0%, #e4eeea 100%);
+}
+
+.container {
+  width: min(780px, 96vw);
+  border: 1px solid #d6e3dd;
+  border-radius: 24px;
+  padding: 14px 0 6px;
+  background: linear-gradient(180deg, #ffffff 0%, #f4faf7 100%);
+  box-shadow: 0 24px 42px rgba(9, 37, 33, 0.16);
+  animation: transitionIn-Y-over 0.42s;
+}
+
+.container table {
+  width: min(640px, 90%);
+}
+
+td {
+  text-align: center;
+}
+
+.header-text {
+  margin-bottom: 8px;
+  color: #123f37;
+  font-size: clamp(27px, 3vw, 35px);
+  font-weight: 800;
+  letter-spacing: -0.35px;
+}
+
+.sub-text {
+  margin-top: 0;
+  color: #667d76;
+  font-size: 14px;
+}
+
+.form-label {
+  color: #2f5f55;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.label-td {
+  text-align: left;
+  padding-top: 8px;
+}
+
+.hover-link1 {
+  font-weight: 700;
+  color: #1b5c52;
+}
+
+.hover-link1:hover {
+  opacity: 0.85;
+}
+
+.login-btn {
+  width: 100%;
+  margin-top: 14px;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 760px) {
+  .container {
+    border-radius: 18px;
+  }
+
+  .container table {
+    width: min(640px, 94%);
+  }
+}
